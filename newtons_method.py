@@ -7,7 +7,7 @@ ChatGPT, for helping diagnose a logic error in my check_if_same() function, basi
 newton's method formula:
 
                 f(num1)
-num2 = num1  +  --------
+num2 = num1  -  --------
                 f'(num1)
 '''
 
